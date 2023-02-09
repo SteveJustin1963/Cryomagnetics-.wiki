@@ -20,7 +20,7 @@ is a type of electron tube that is used to amplify microwave signals.
 
 ## A Tesla 
 is a unit of magnetic flux density, named after the inventor and electrical engineer Nikola Tesla.
-![image](https://user-images.githubusercontent.com/58069246/214207744-0bc7c650-ecaa-4891-b1ef-c7adcf7bbddc.png)
+ 
 
 
 
