@@ -53,12 +53,56 @@ Procedure:
 
 4. Take a neodymium magnet or other strong magnet and bring it close to the superconductor. Observe what happens when the magnet approaches or is placed on top of the superconductor.
 
-The most intriguing aspect of this experiment is the phenomenon of magnetic levitation or the Meissner effect. When the high-temperature superconductor reaches its critical temperature and transitions into the superconducting state, it expels magnetic fields from its interior. This expulsion of magnetic fields creates a repulsive force between the magnet and the superconductor, causing the superconductor to levitate above the magnet.
+The most intriguing aspect of this experiment is the phenomenon of magnetic levitation or the `Meissner effect`. When the high-temperature superconductor reaches its critical temperature and transitions into the superconducting state, it expels magnetic fields from its interior. This expulsion of magnetic fields creates a repulsive force between the magnet and the superconductor, causing the superconductor to levitate above the magnet.
 
 You can observe the levitation of the superconductor and its ability to maintain a stable position in mid-air, defying the pull of gravity. You can also explore the behavior of the levitating superconductor when different magnets or magnetic arrangements are used.
 
 This experiment showcases the remarkable properties of superconductors at low temperatures and their ability to expel magnetic fields, leading to fascinating levitation effects. It provides a visually captivating demonstration of the interaction between cryogenic temperatures, magnetic fields, and superconductivity.
 
+## Meissner effect
+The Meissner effect is a fundamental phenomenon in superconductivity where a material exhibits the complete expulsion of magnetic fields when it transitions into the superconducting state. It was first discovered by Walther Meissner and Robert Ochsenfeld in 1933.
+
+When a material becomes superconducting, it undergoes a phase transition where it achieves zero electrical resistance and perfect diamagnetism. Perfect diamagnetism means that the material actively expels any external magnetic field from its interior, resulting in a complete magnetic field exclusion.
+
+The Meissner effect can be explained by the behavior of superconducting electrons within the material. In a superconductor, electrons form pairs called Cooper pairs due to the interaction with the lattice vibrations (phonons). These Cooper pairs have unique quantum mechanical properties that allow them to flow without any resistance.
+
+When a superconductor is subjected to an external magnetic field, the Cooper pairs collectively react to the field. They generate an opposing current that exactly cancels out the applied magnetic field within the superconductor, effectively expelling the magnetic field lines from its interior. This cancellation of the magnetic field is what leads to the exclusion of the field, creating a perfect diamagnetic response.
+
+As a result of the Meissner effect, a superconductor exhibits two important characteristics when it is in the superconducting state and subjected to a magnetic field:
+
+1. Magnetic Field Exclusion: The superconductor expels the magnetic field from its interior, causing the field lines to bend around the material.
+
+2. Perfect Diamagnetism: The magnetic field exclusion results in the superconductor behaving as a perfect diamagnet, with zero magnetic susceptibility.
+
+The Meissner effect is a key feature of superconductors and has significant practical implications. It enables phenomena like magnetic levitation, where a superconductor can float above or repel magnetic fields, as demonstrated in various applications such as magnetic levitation trains and superconducting levitation devices.
+
+The Meissner effect also plays a crucial role in the field of applied superconductivity, as it allows for the creation of powerful and stable superconducting magnets used in applications such as MRI machines, particle accelerators, and fusion reactors.
+
+The Meissner effect can be described mathematically using Maxwell's equations and the London equations, which are phenomenological equations that describe the electromagnetic properties of superconductors. 
+
+Maxwell's equations provide the fundamental laws governing electromagnetism, and they can be written in differential form as:
+
+∇ · E = ρ/ε₀      (1)
+∇ · B = 0         (2)
+∇ × E = - ∂B/∂t   (3)
+∇ × B = μ₀J + μ₀ε₀∂E/∂t     (4)
+
+where E represents the electric field, B represents the magnetic field, ρ is the charge density, J is the current density, ε₀ is the vacuum permittivity, and μ₀ is the vacuum permeability.
+
+The London equations describe the superconducting response to an external magnetic field and can be written as:
+
+J = nse²E/m         (5)
+∇ × J = -μ₀nse²B/m      (6)
+
+where J is the current density, n is the number density of charge carriers, e is the charge of a single carrier, E is the electric field, B is the magnetic field, m is the mass of a single carrier, and μ₀ is the vacuum permeability.
+
+By combining these equations, we can derive the behavior of the magnetic field within a superconductor. When a superconductor is in its superconducting state, the London equations indicate that the current density, J, is proportional to the electric field, E, and opposes any change in the magnetic field, B.
+
+This opposition to changes in the magnetic field is what leads to the expulsion of magnetic field lines from the interior of the superconductor. As a result, the superconductor exhibits perfect diamagnetism, with no magnetic field penetrating its interior.
+
+The mathematical description of the Meissner effect is more involved and requires additional considerations, such as boundary conditions at the surface of the superconductor and the critical magnetic field, but the London equations provide a foundation for understanding the basic behavior of the Meissner effect.
+
+It's important to note that the Meissner effect is a macroscopic phenomenon that emerges from the behavior of countless Cooper pairs and their collective response to the external magnetic field. The quantum mechanical nature of Cooper pairs and their ability to flow without resistance is a crucial factor in the Meissner effect, but its detailed mathematical description goes beyond the scope of this explanation.
 
 
 ## Magnetic Field Mapping: 
